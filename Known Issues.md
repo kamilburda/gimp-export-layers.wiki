@@ -16,7 +16,7 @@ not just the first layer:
 * HTML.
 
 On Windows, the following file formats don't work properly if file paths contain
-Unicode characters:
+accented characters:
 * DDS,
 * OpenRaster,
 * X PixMap Image.
