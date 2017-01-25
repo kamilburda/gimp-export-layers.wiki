@@ -62,38 +62,3 @@ To save settings permanently, press the "Settings" button and choose
 
 To reset settings to their default values, press the "Settings" button and
 choose "Reset Settings".
-
-
-More Settings
-=============
-
-
-
-
-Customizing Layer Names
------------------------
-
-
-
-
-Previews
---------
-
-
-
-
-Additional Operations
----------------------
-
-
-
-
-Additional Filters
-------------------
-
-
-
-
-Tagging Layers
---------------
-
