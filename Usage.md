@@ -3,7 +3,7 @@ Basic Usage
 
 From the main menu, select "File -> Export Layers...". A dialog appears,
 allowing you to specify output folder, file extension and a few other settings
-described in [Settings](#Settings).
+described in [Basic Settings](#Basic Settings).
 
 To export layers, press the "Export" button. A dialog corresponding to the file
 format appears, allowing you to adjust export settings. Some file formats don't
