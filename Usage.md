@@ -1,5 +1,5 @@
 Basic Usage
-===========
+-----------
 
 From the main menu, select "File -> Export Layers...". A dialog appears,
 allowing you to specify output folder, file extension and a few other settings
