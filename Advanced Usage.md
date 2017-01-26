@@ -91,7 +91,7 @@ Arguments:
 
 **\[tags\]**
 
-This field yields all tags of a layer in the format "\[<tag1>\] \[<tag2>\] ...".
+This field yields all tags of a layer in the format "\[\<tag1\>\] \[\<tag2\>\] ...".
 See [Tagging Layers](#tagging-layers) for information about layer tags.
 
 Arguments:
