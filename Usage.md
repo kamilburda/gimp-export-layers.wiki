@@ -62,3 +62,9 @@ To save settings permanently, press the "Settings" button and choose
 
 To reset settings to their default values, press the "Settings" button and
 choose "Reset Settings".
+
+
+More settings
+-------------
+
+For additional features, see [Advanced Usage](../Advanced-Usage).
