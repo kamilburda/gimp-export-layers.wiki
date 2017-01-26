@@ -8,6 +8,9 @@ format appears, allowing you to adjust export settings. Some file formats don't
 have dialogs, while some file formats display the dialog for each layer (this
 can't be prevented because the file format only allows an interactive export).
 
+By default, layer names are used as filenames. To customize this behavior, see
+[Customizing Layer Names](Advanced-Usage#customizing-layer-names).
+
 
 Repeating Last Export
 ---------------------
