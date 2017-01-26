@@ -207,12 +207,12 @@ Tagging Layers
 Tags attached to layers allow you to customize each layer individually. To
 attach a tag to one or more layers, select them in the
 [layer name preview](#preview), right-click on the selection and choose your
-tag. Currently, Export Layers recognizes only "Background" and "Foreground" tags
-during processing.
+tag. Tagged layers are indicated with a tag icon in the preview.
 
-However, you can still add custom tags if desired - right-click anywhere on the
-layer name preview, select "Add tag..." and name your new tag. You can then add
-the tag to any layer.
+Currently, Export Layers recognizes only "Background" and "Foreground" tags
+during processing. However, you can still add custom tags if desired -
+right-click anywhere on the layer name preview, select "Add tag..." and name
+your new tag. You can then add the tag to any layer.
 
 To remove custom tags, you must first remove them from all
 layers, then right-click anywhere on the layer name preview, select
