@@ -193,8 +193,7 @@ information about tags.
 **Only top-level layers**
 
 Export only layers at the top of the layer tree (i.e. do not export layers
-inside any layer group). See [Tagging Layers](#tagging-layers) for information 
-about tags.
+inside any layer group).
 
 **Only layers selected in preview**
 
