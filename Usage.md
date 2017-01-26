@@ -1,9 +1,7 @@
-Basic Usage
------------
+Once you open an image in GIMP, select "File -> Export Layers...". A dialog appears,
+allowing you to specify output folder and [a few basic settings](#basic-settings):
 
-From the main menu, select "File -> Export Layers...". A dialog appears,
-allowing you to specify output folder, file extension and a few other settings
-described in [Basic Settings](#basic-settings).
+![Basic usage of the Export Layers dialog](../images/usage_dialog.png)
 
 To export layers, press the "Export" button. A dialog corresponding to the file
 format appears, allowing you to adjust export settings. Some file formats don't
