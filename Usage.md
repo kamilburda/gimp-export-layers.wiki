@@ -66,4 +66,4 @@ More settings
 -------------
 
 If you need to further customize the export, see
-[Advanced Usage](../Advanced-Usage).
+[Advanced Usage](Advanced-Usage).
