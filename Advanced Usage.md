@@ -8,9 +8,9 @@ The advanced dialog allows you, among other things, to customize the layer name,
 add operations executed before the export of each layer and add filters to
 exclude specific layers.
 
-You can adjust the width/height of the bottom pane (between the file extension
-and the buttons to add operations/filters) and the side pane (between the folder
-chooser and the preview).
+You can adjust the height of the bottom pane (between the file extension and the
+buttons to add operations/filters) and the width of the pane between the folder
+chooser and the preview.
 
 
 Preview
@@ -52,12 +52,12 @@ Invalid arguments result in the field being printed literally.
 
 ### Available fields
 
-You can choose the fields from the dropdown list when clicking on the text entry
-or typing the fields manually.
+You can choose the fields from the dropdown list displayed when clicking on the
+text entry or you can type the fields manually.
 
 **\[number\]**
 
-This field yields a number incrementing per each layer.
+A number incrementing per each layer.
 
 Examples:
 * \[1\] -> 1, 2, ...
@@ -66,34 +66,35 @@ Examples:
 
 **\[layer name\]**
 
-This field yields the layer name.
+The layer name.
 
 Arguments:
 * "keep extension": If a layer has a recognized file extension, don't remove it.
 * "keep only identical extension": If a layer has a recognized file extension
-and it matches the specified file extension, don't remove it.
+and it matches the extension in the "File extension" text entry, don't remove
+it.
 
 **\[image name\]**
 
-This field yields the current image name.
+The current image name.
 
 Arguments:
 * "keep extension": Do not remove the file extension of the image if it has one.
 
 **\[layer path\]**
 
-This field yields the "full path" of a layer. For example, if the image has a
-layer group named "Frames" and the layer group has a layer named "Top", the
-layer path will be "Frames-Top".
+The "full path" of a layer. For example, if the image has a layer group named
+"Frames" and the layer group has a layer named "Top", the path for the layer
+will be "Frames-Top".
 
 Arguments:
 * path separator: A string that separates the path components. Defaults to "-".
 
 **\[tags\]**
 
-This field yields all tags of a layer in the format
-"\[\<tag1\>\] \[\<tag2\>\] ...". Tags are printed in alphabetical order. See
-[Tagging Layers](#tagging-layers) for information about layer tags.
+All tags of a layer in the format "\[\<tag1\>\] \[\<tag2\>\] ...". Tags are
+printed in alphabetical order. See [Tagging Layers](#tagging-layers) for
+information about layer tags.
 
 Arguments:
 * specific tags: By default, all tags are printed. To print only specific tags,
@@ -101,7 +102,7 @@ specify them as comma-separated arguments.
 
 **\[current date\]**
 
-This field prints the current date.
+The current date.
 
 Arguments:
 * date format: Date format as per the
