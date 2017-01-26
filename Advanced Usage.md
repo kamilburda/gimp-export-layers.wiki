@@ -91,8 +91,9 @@ Arguments:
 
 **\[tags\]**
 
-This field yields all tags of a layer in the format "\[\<tag1\>\] \[\<tag2\>\] ...".
-See [Tagging Layers](#tagging-layers) for information about layer tags.
+This field yields all tags of a layer in the format
+"\[\<tag1\>\] \[\<tag2\>\] ...". Tags are printed in alphabetical order. See
+[Tagging Layers](#tagging-layers) for information about layer tags.
 
 Arguments:
 * specific tags: By default, all tags are printed. To print only specific tags,
