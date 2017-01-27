@@ -11,15 +11,16 @@ Windows
 Make sure you installed GIMP with support for Python scripting.
 
 Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]\.gimp-2.8\plug-ins`
-(usually `C:\Users\[your username]\.gimp-2.8\plug-ins`).
+`[your home folder]\.gimp-[GIMP version]\plug-ins`.
+Example: `C:\Users\khalim\.gimp-2.8\plug-ins`
 
 
 Linux
 -----
 
 Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]/.gimp-2.8/plug-ins` (usually `/home/[your username]/.gimp-2.8/plug-ins`).
+`[your home folder]/.gimp-[GIMP version]/plug-ins`.
+Example: `/home/khalim/.gimp-2.8/plug-ins`
 
 If necessary, make `export_layers.py` executable, e.g. from the terminal:
 
@@ -30,8 +31,8 @@ OS X
 ----
 
 Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]/Library/Application Support/GIMP/2.8/plug-ins`
-(usually `/Users/[your username]/Library/Application Support/GIMP/2.8/plug-ins`).
+`[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`.
+Example: `/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
 
 If necessary, make `export_layers.py` executable, e.g. from the terminal:
 
