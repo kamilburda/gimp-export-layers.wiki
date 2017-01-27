@@ -1,3 +1,15 @@
+Contents
+--------
+
+1. [Dialog](#dialog)
+2. [Customizing Layer Names](#customizing-layer-names)
+3. [Additional Operations](#additional-operations)
+4. [Additional Filters](#additional-filters)
+5. [Tagging Layers](#tagging-layers)
+
+Dialog
+------
+
 If you wish to further customize the export beyond the basic features of Export
 Layers, you can do so in the "advanced" version of the main dialog. To show the
 advanced dialog, press the "Settings" button and choose "Show More Settings".
@@ -13,9 +25,7 @@ You can adjust the height of the bottom pane (between the file extension and the
 buttons to add operations/filters) and the width of the pane between the folder
 chooser and the preview.
 
-
-Preview
--------
+### Preview
 
 Because the number of operations and filters can get overwhelming, the preview
 can help you by showing how the layers will be exported.
