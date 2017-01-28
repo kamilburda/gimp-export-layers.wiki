@@ -5,7 +5,7 @@ Contents
 2. [Windows](#windows)
 3. [Linux](#linux)
 4. [OS X](#os-x)
-5. [Upgrading to 3.0](#upgrading-to-3.0)
+5. [Upgrading to 3.0](#upgrading-to-30)
 
 
 Requirements
@@ -67,6 +67,7 @@ Upgrading to 3.0
 
 Due to numerous significant changes in the plug-in in version 3.0, make sure you
 do a complete reinstall when upgrading from an earlier version to 3.0:
+
 1. Reset settings by pressing the "Reset Settings" button.
 2. Remove the `export_layers.py` file and the `export_layers` folder from the
 installation folder.
