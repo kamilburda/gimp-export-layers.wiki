@@ -46,20 +46,21 @@ The text entry next to "Save as" lets you customize the filenames. Layer names
 are used by default.
 
 There are several built-in "fields" that you can combine to form a filename
-pattern. For example, "image\[001\]" names the layers according to the number
-pattern "image001", "image002" and so on. The preview automatically updates as
-you change the filename pattern and so can greatly help you figure out how your
-specified pattern affects the layer names.
+pattern. For example, "image\[001\]" renames the layers to "image001",
+"image002" and so on.
+
+The preview automatically updates as you change the filename pattern and so can
+greatly help you figure out how your specified pattern affects the layer names.
 
 Fields must be enclosed in square brackets and must have a correct number of
 arguments. If you place the text cursor inside a field, a corresponding tooltip
 above the text entry shows you the name and the number of possible arguments.
 
-To escape the square brackets, simply double them (i.e. "\[\[" and "\]\]").
-
 Arguments must be separated by commas. Arguments in italic are optional.
 Arguments with slashes indicates a single choice of one of the specified values.
 Invalid arguments result in the field being printed literally.
+
+To escape the square brackets, simply double them (i.e. "\[\[" and "\]\]").
 
 ### Available fields
 
@@ -68,7 +69,10 @@ text entry or you can type the fields manually.
 
 **\[number\]**
 
-A number incrementing per each layer.
+A number incrementing for each layer.
+
+The numbering is separate for each layer group if
+"Treat layer groups as folders" is enabled.
 
 Examples:
 * \[1\] -\> 1, 2, ...
