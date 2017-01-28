@@ -50,3 +50,15 @@ and change its contents to the following:
     python=/usr/bin/python
     /usr/bin/python=/usr/bin/python
     :Python:E::py::python:
+
+
+Upgrading to 3.0
+----------------
+
+Due to numerous significant changes in the plug-in in version 3.0, make sure you
+do a complete reinstall when upgrading from an earlier version to 3.0:
+1. Reset settings by pressing the "Reset Settings" button.
+2. Remove the `export_layers.py` file and the `export_layers` folder from the
+installation folder.
+3. Run GIMP (so that GIMP "forgets" about the plug-in).
+4. Install the new version.
