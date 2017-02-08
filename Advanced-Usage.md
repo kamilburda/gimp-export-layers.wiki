@@ -4,7 +4,7 @@ Contents
 1. [Dialog](#dialog)
 2. [Customizing Layer Names](#customizing-layer-names)
 3. [Additional Operations](#additional-operations)
-4. [Additional Filters](#additional-filters)
+4. [Additional Constraints](#additional-constraints)
 5. [Tagging Layers](#tagging-layers)
 
 Dialog
@@ -18,17 +18,17 @@ advanced dialog, press the "Settings" button and choose "Show More Settings".
 (https://raw.githubusercontent.com/wiki/khalim19/gimp-plugin-export-layers/images/advanced_usage_dialog.png)
 
 The advanced dialog allows you, among other things, to customize the layer name,
-add operations executed before the export of each layer and add filters to
+add operations executed before the export of each layer and add constraints to
 exclude specific layers.
 
 You can adjust the height of the bottom pane (between the file extension and the
-buttons to add operations/filters) and the width of the pane between the folder
-chooser and the preview.
+buttons to add operations/constraints) and the width of the pane between the
+folder chooser and the preview.
 
 ### Preview
 
-Because the number of operations and filters can get overwhelming, the preview
-can help you by showing how the layers will be exported.
+Because the number of operations and constraints can get overwhelming, the
+preview can help you by showing how the layers will be exported.
 
 The upper part of the preview displays the names of layers to be exported
 ("layer name preview"), along with their folder structure if "Treat layer groups
@@ -136,7 +136,7 @@ To add custom operations before the export of each layer, press the
 Insert layers tagged with "Background" as background for each layer. To set a
 layer as a background layers, see [Tagging Layers](#tagging-layers). Note that
 even background layers get exported - to prevent this behavior, enable the
-"Only layers without tags" filter.
+"Only layers without tags" constraint.
 
 **Insert foreground layers**
 
@@ -177,11 +177,11 @@ If a layer has a recognized file extension, use that file extension instead of
 the file extension in the "File extension" text entry.
 
 
-Additional Filters
-------------------
+Additional Constraints
+----------------------
 
 To include or exclude layers according to specific criteria, press the
-"Add Filter..." button and select one of the filters described below.
+"Add Constraint..." button and select one of the constraints described below.
 
 **Include layers**
 
