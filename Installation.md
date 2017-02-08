@@ -32,10 +32,6 @@ Copy the `export_layers.py` file and the `export_layers` folder to
 `[your home folder]/.gimp-[GIMP version]/plug-ins`.
 Example: `/home/khalim/.gimp-2.8/plug-ins`
 
-If necessary, make `export_layers.py` executable, e.g. from the terminal:
-
-    chmod +x "export_layers.py"
-
 
 OS X
 ----
@@ -43,10 +39,6 @@ OS X
 Copy the `export_layers.py` file and the `export_layers` folder to
 `[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`.
 Example: `/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
-
-If necessary, make `export_layers.py` executable, e.g. from the terminal:
-
-    chmod +x "export_layers.py"
 
 GIMP for OS X may have Python 2.6 bundled, which will not work with this
 plug-in, since Python 2.7 is required.
