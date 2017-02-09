@@ -22,13 +22,13 @@ Make sure you installed GIMP with support for Python scripting.
 
 Copy the following files and folders:
 
-    `export_layers.py`
-    `export_layers`
-    `pygimplib`
+    export_layers.py
+    export_layers
+    pygimplib
 
 to
 
-    `[your home folder]\.gimp-[GIMP version]\plug-ins`
+    [your home folder]\.gimp-[GIMP version]\plug-ins
 
 Example of the installation folder: `C:\Users\khalim\.gimp-2.8\plug-ins`
 
@@ -38,13 +38,13 @@ Linux
 
 Copy the following files and folders:
 
-    `export_layers.py`
-    `export_layers`
-    `pygimplib`
+    export_layers.py
+    export_layers
+    pygimplib
 
 to
 
-    `[your home folder]/.gimp-[GIMP version]/plug-ins`
+    [your home folder]/.gimp-[GIMP version]/plug-ins
 
 Example of the installation folder: `/home/khalim/.gimp-2.8/plug-ins`
 
@@ -54,13 +54,13 @@ OS X
 
 Copy the following files and folders:
 
-    `export_layers.py`
-    `export_layers`
-    `pygimplib`
+    export_layers.py
+    export_layers
+    pygimplib
 
 to
 
-    `[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`
+    [your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins
 
 Example of the installation folder:
 `/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
