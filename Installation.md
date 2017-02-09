@@ -82,8 +82,8 @@ and change its contents to the following:
 Upgrading to 3.0
 ----------------
 
-Due to numerous significant changes in version 3.0, make sure you do a complete
-reinstall when upgrading from an earlier version:
+Due to numerous significant changes in version 3.0, make sure you perform a
+complete reinstall when upgrading from an earlier version:
 
 1. Reset settings by pressing the "Reset Settings" button.
 2. Remove the `export_layers.py` file and the `export_layers` folder from the
