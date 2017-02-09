@@ -20,25 +20,50 @@ Windows
 
 Make sure you installed GIMP with support for Python scripting.
 
-Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]\.gimp-[GIMP version]\plug-ins`.
-Example: `C:\Users\khalim\.gimp-2.8\plug-ins`
+Copy the following files and folders:
+
+    `export_layers.py`
+    `export_layers`
+    `pygimplib`
+
+to
+
+    `[your home folder]\.gimp-[GIMP version]\plug-ins`
+
+Example of an installation directory: `C:\Users\khalim\.gimp-2.8\plug-ins`
 
 
 Linux
 -----
 
-Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]/.gimp-[GIMP version]/plug-ins`.
-Example: `/home/khalim/.gimp-2.8/plug-ins`
+Copy the following files and folders:
+
+    `export_layers.py`
+    `export_layers`
+    `pygimplib`
+
+to
+
+    `[your home folder]/.gimp-[GIMP version]/plug-ins`
+
+Example of an installation directory: `/home/khalim/.gimp-2.8/plug-ins`
 
 
 OS X
 ----
 
-Copy the `export_layers.py` file and the `export_layers` folder to
-`[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`.
-Example: `/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
+Copy the following files and folders:
+
+    `export_layers.py`
+    `export_layers`
+    `pygimplib`
+
+to
+
+    `[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`
+
+Example of an installation directory:
+`/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
 
 GIMP for OS X may have Python 2.6 bundled, which will not work with this
 plug-in, since Python 2.7 is required.
@@ -57,8 +82,8 @@ and change its contents to the following:
 Upgrading to 3.0
 ----------------
 
-Due to numerous significant changes in the plug-in in version 3.0, make sure you
-do a complete reinstall when upgrading from an earlier version to 3.0:
+Due to numerous significant changes in version 3.0, make sure you do a complete
+reinstall when upgrading from an earlier version:
 
 1. Reset settings by pressing the "Reset Settings" button.
 2. Remove the `export_layers.py` file and the `export_layers` folder from the
