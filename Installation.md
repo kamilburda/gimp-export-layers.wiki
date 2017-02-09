@@ -30,7 +30,7 @@ to
 
     `[your home folder]\.gimp-[GIMP version]\plug-ins`
 
-Example of an installation directory: `C:\Users\khalim\.gimp-2.8\plug-ins`
+Example of the installation folder: `C:\Users\khalim\.gimp-2.8\plug-ins`
 
 
 Linux
@@ -46,7 +46,7 @@ to
 
     `[your home folder]/.gimp-[GIMP version]/plug-ins`
 
-Example of an installation directory: `/home/khalim/.gimp-2.8/plug-ins`
+Example of the installation folder: `/home/khalim/.gimp-2.8/plug-ins`
 
 
 OS X
@@ -62,7 +62,7 @@ to
 
     `[your home folder]/Library/Application Support/GIMP/[GIMP version]/plug-ins`
 
-Example of an installation directory:
+Example of the installation folder:
 `/Users/khalim/Library/Application Support/GIMP/2.8/plug-ins`
 
 GIMP for OS X may have Python 2.6 bundled, which will not work with this
