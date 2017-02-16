@@ -134,7 +134,7 @@ To add custom operations before the export of each layer, press the
 **Insert background layers**
 
 Insert layers tagged with "Background" as background for each layer. To set a
-layer as a background layers, see [Tagging Layers](#tagging-layers). Note that
+layer as a background layer, see [Tagging Layers](#tagging-layers). Note that
 even background layers get exported - to prevent this behavior, enable the
 "Only layers without tags" constraint.
 
