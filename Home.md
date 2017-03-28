@@ -8,5 +8,4 @@ export layers as separate images.
 **Need more customization?** Check out [Advanced Usage](Advanced-Usage).
 
 **Having trouble?** Consult the [Known Issues](Known-Issues) or feel free to
-[report other issues or ask questions]
-(https://github.com/khalim19/gimp-plugin-export-layers#support).
+[report other issues or ask questions](https://github.com/khalim19/gimp-plugin-export-layers#support).
